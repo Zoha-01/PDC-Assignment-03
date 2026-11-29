@@ -22,3 +22,4 @@
 - Placed breakpoints in the Java editor margin to pause parallel execution.
 - Launched application in Debug mode and switched to Eclipse Debug Perspective.
 - Inspected individual MPI rank threads independently inside the Debug panel.
+- Verified Step Into (F5), Step Over (F6), and Step Return (F7) thread controls.
