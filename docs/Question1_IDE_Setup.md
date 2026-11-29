@@ -13,3 +13,4 @@
 - Created a new Java Project named PDC_Assignment_03 in Eclipse workspace.
 - Disabled module-info.java creation to maintain classpath compatibility with MPJ.
 - Opened Build Path > Configure Build Path > Libraries > Add External JARs.
+- Linked mpj.jar from the MPJ Express lib/ directory into the project classpath.
