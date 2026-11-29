@@ -6,3 +6,4 @@
 - Downloaded Eclipse IDE for Java Developers (x86_64) and extracted to local drive.
 ## 1.2 Debugger Plugin Installation
 - Unpacked MPJ_Express_Debugger_1.0.0 archive to locate the Eclipse plugin JAR.
+- Copied MPJ_Express_Debugger_1.0.0.jar into the Eclipse plugins/ directory.
