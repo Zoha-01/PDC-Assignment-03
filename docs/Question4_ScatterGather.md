@@ -19,3 +19,4 @@
 - Populated 16-element integer array [1..16] in root sendBuffer on Process 0.
 - Invoked MPI.COMM_WORLD.Scatter to distribute 4 integers to each rank.
 - Executed local element-wise multiplication by 2 across each worker buffer.
+- Invoked MPI.COMM_WORLD.Gather to collect doubled chunks back into root buffer.
