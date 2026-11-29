@@ -3,3 +3,4 @@
 - Analyzed niodev driver built on non-blocking java.nio TCP/IP socket channels.
 - Evaluated niodev portability across standard Ethernet clusters without native binaries.
 - Analyzed hybdev hybrid driver combining intra-node SMP shared memory with niodev.
+- Highlighted hybdev latency reduction on multi-socket multicore compute nodes.
