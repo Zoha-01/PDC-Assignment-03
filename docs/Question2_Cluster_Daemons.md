@@ -8,3 +8,4 @@
 ## 2.2 Compiling nativempjdev.dll in Visual Studio
 - Created an empty C++ project in Visual Studio targeting x64 architecture.
 - Configured project properties Configuration Type to Dynamic Library (.dll).
+- Added %JAVA_HOME%\include and %JAVA_HOME%\include\win32 to include directories.
