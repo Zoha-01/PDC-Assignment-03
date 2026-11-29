@@ -8,3 +8,4 @@
 - Parameter 1 sendbuf: Source buffer holding outgoing data elements.
 - Parameter 2 sendoffset: Starting index offset within sendbuf.
 - Parameter 3 sendcount: Number of elements transmitted per process segment.
+- Parameter 4 sendtype: MPI datatype specification for outgoing elements (MPI.INT).
