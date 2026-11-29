@@ -4,3 +4,4 @@
 - Evaluated niodev portability across standard Ethernet clusters without native binaries.
 - Analyzed hybdev hybrid driver combining intra-node SMP shared memory with niodev.
 - Highlighted hybdev latency reduction on multi-socket multicore compute nodes.
+- Analyzed native device driver leveraging JNI to call native C/C++ MPI libraries.
