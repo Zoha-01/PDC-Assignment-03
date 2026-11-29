@@ -20,3 +20,4 @@
 ## 1.4 Local Debugging Workflow
 - Assigned base JDWP debug port value 8000 under MPJ Parameters.
 - Placed breakpoints in the Java editor margin to pause parallel execution.
+- Launched application in Debug mode and switched to Eclipse Debug Perspective.
