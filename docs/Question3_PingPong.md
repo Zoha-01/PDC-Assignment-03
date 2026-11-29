@@ -21,3 +21,4 @@
 - Implemented iterative while loop running until counter reaches threshold of 10.
 - Process 0 transmits counter to Process 1 and blocks on Recv for updated value.
 - Process 1 receives counter, increments integer by 1, and sends back to Process 0.
+- Verified clean exit of both ranks once counter hits threshold 10.
