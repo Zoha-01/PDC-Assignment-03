@@ -10,3 +10,4 @@
 - Launched eclipse.exe with Administrator privileges to register new OSGi bundles.
 - Opened Run > Run Configurations and verified MPJ Express Application entry.
 ## 1.3 Java Project & Multicore Configuration
+- Created a new Java Project named PDC_Assignment_03 in Eclipse workspace.
