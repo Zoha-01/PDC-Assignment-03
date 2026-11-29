@@ -13,3 +13,4 @@
 - Parameter 6 recvoffset: Starting index offset within recvbuf.
 - Parameter 7 recvcount: Number of elements received per process segment.
 - Parameter 8 recvtype: MPI datatype specification for incoming elements (MPI.INT).
+- Parameter 9 root: Rank identifier of the coordinator process (Rank 0).
