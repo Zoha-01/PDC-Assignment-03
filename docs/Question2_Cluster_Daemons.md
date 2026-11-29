@@ -6,3 +6,4 @@
 - Highlighted hybdev latency reduction on multi-socket multicore compute nodes.
 - Analyzed native device driver leveraging JNI to call native C/C++ MPI libraries.
 ## 2.2 Compiling nativempjdev.dll in Visual Studio
+- Created an empty C++ project in Visual Studio targeting x64 architecture.
