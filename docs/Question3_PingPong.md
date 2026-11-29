@@ -16,3 +16,4 @@
 - Defined MPI_COMM_SELF as private communicator containing only the calling process.
 - Defined MPI_COMM_NULL as invalid/null handle for uninitialized communicators.
 ## 3.4 Ping-Pong Program Architecture
+- Validated communicator size equals exactly 2 processes before starting loop.
