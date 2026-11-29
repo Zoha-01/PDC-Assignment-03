@@ -17,3 +17,4 @@
 - Created a new MPJ Express Application launch profile in Run Configurations.
 - Configured MPJ_HOME path parameter under the MPJ Parameters tab.
 - Set number of processes (np = 4) and communication device (dev = multicore).
+## 1.4 Local Debugging Workflow
