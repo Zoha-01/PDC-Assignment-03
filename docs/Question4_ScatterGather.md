@@ -5,3 +5,4 @@
 - Analyzed how Scatter slices root buffer into equal contiguous chunks by rank.
 - Analyzed how Gather reassembles worker chunks sequentially by rank order at root.
 ## 4.2 Nine Mandatory Parameters of Scatter and Gather
+- Parameter 1 sendbuf: Source buffer holding outgoing data elements.
