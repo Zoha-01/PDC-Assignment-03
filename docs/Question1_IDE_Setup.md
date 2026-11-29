@@ -15,3 +15,4 @@
 - Opened Build Path > Configure Build Path > Libraries > Add External JARs.
 - Linked mpj.jar from the MPJ Express lib/ directory into the project classpath.
 - Created a new MPJ Express Application launch profile in Run Configurations.
+- Configured MPJ_HOME path parameter under the MPJ Parameters tab.
