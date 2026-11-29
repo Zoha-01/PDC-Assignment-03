@@ -20,3 +20,4 @@
 - Initialized single-element integer counter array to 0 on Process 0.
 - Implemented iterative while loop running until counter reaches threshold of 10.
 - Process 0 transmits counter to Process 1 and blocks on Recv for updated value.
+- Process 1 receives counter, increments integer by 1, and sends back to Process 0.
