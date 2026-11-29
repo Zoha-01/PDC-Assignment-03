@@ -19,3 +19,4 @@
 - Verified mpjdaemon.bat -status reports active daemon process ID.
 - Documented mpjclean behavior for terminating hung user processes on Linux clusters.
 - Verified mpjdaemon.bat -halt gracefully shuts down active daemon instances.
+## 2.4 JVM Memory, CLI Arguments & Logging Configuration
