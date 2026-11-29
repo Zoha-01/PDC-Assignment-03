@@ -7,3 +7,4 @@
 ## 1.2 Debugger Plugin Installation
 - Unpacked MPJ_Express_Debugger_1.0.0 archive to locate the Eclipse plugin JAR.
 - Copied MPJ_Express_Debugger_1.0.0.jar into the Eclipse plugins/ directory.
+- Launched eclipse.exe with Administrator privileges to register new OSGi bundles.
