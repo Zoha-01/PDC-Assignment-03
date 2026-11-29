@@ -20,3 +20,4 @@
 - Invoked MPI.COMM_WORLD.Scatter to distribute 4 integers to each rank.
 - Executed local element-wise multiplication by 2 across each worker buffer.
 - Invoked MPI.COMM_WORLD.Gather to collect doubled chunks back into root buffer.
+- Verified final aggregated output [2, 4, 6, ..., 32] on Process 0.
