@@ -15,3 +15,4 @@
 - Parameter 8 recvtype: MPI datatype specification for incoming elements (MPI.INT).
 - Parameter 9 root: Rank identifier of the coordinator process (Rank 0).
 ## 4.3 Parallel Array Doubling Workflow
+- Validated execution across exactly 4 processes with unit chunk size of 4.
