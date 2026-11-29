@@ -1,3 +1,4 @@
 ﻿# Question 2: Cluster Execution, Device Drivers, Native Compilation, and Daemons
 ## 2.1 Comparison of MPJ Express Communication Drivers
 - Analyzed niodev driver built on non-blocking java.nio TCP/IP socket channels.
+- Evaluated niodev portability across standard Ethernet clusters without native binaries.
