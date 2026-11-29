@@ -19,3 +19,4 @@
 - Set number of processes (np = 4) and communication device (dev = multicore).
 ## 1.4 Local Debugging Workflow
 - Assigned base JDWP debug port value 8000 under MPJ Parameters.
+- Placed breakpoints in the Java editor margin to pause parallel execution.
