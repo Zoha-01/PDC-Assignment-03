@@ -14,3 +14,4 @@
 - Contrasted two-party tagged point-to-point messaging with group collective routines.
 - Defined MPI_COMM_WORLD as global communicator spanning all spawned processes.
 - Defined MPI_COMM_SELF as private communicator containing only the calling process.
+- Defined MPI_COMM_NULL as invalid/null handle for uninitialized communicators.
