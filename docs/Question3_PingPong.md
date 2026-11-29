@@ -19,3 +19,4 @@
 - Validated communicator size equals exactly 2 processes before starting loop.
 - Initialized single-element integer counter array to 0 on Process 0.
 - Implemented iterative while loop running until counter reaches threshold of 10.
+- Process 0 transmits counter to Process 1 and blocks on Recv for updated value.
