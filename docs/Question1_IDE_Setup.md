@@ -23,3 +23,4 @@
 - Launched application in Debug mode and switched to Eclipse Debug Perspective.
 - Inspected individual MPI rank threads independently inside the Debug panel.
 - Verified Step Into (F5), Step Over (F6), and Step Return (F7) thread controls.
+## 1.5 Remote Debugging & Working Directory State Partitioning
