@@ -5,3 +5,8 @@
 - config/: Cluster node configuration
 - docs/: Technical solutions
 - screenshots/: Execution evidence
+
+## Prerequisites
+- Java Development Kit (JDK 17/25)
+- Eclipse IDE for Java Developers
+- MPJ Express v0.44
