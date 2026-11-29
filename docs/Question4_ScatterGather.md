@@ -7,3 +7,4 @@
 ## 4.2 Nine Mandatory Parameters of Scatter and Gather
 - Parameter 1 sendbuf: Source buffer holding outgoing data elements.
 - Parameter 2 sendoffset: Starting index offset within sendbuf.
+- Parameter 3 sendcount: Number of elements transmitted per process segment.
