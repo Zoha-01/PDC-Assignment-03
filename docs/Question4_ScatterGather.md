@@ -10,3 +10,4 @@
 - Parameter 3 sendcount: Number of elements transmitted per process segment.
 - Parameter 4 sendtype: MPI datatype specification for outgoing elements (MPI.INT).
 - Parameter 5 recvbuf: Destination buffer storing incoming data elements.
+- Parameter 6 recvoffset: Starting index offset within recvbuf.
