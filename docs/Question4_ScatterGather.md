@@ -18,3 +18,4 @@
 - Validated execution across exactly 4 processes with unit chunk size of 4.
 - Populated 16-element integer array [1..16] in root sendBuffer on Process 0.
 - Invoked MPI.COMM_WORLD.Scatter to distribute 4 integers to each rank.
+- Executed local element-wise multiplication by 2 across each worker buffer.
