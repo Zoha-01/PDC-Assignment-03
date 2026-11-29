@@ -6,3 +6,4 @@
 - Analyzed how Gather reassembles worker chunks sequentially by rank order at root.
 ## 4.2 Nine Mandatory Parameters of Scatter and Gather
 - Parameter 1 sendbuf: Source buffer holding outgoing data elements.
+- Parameter 2 sendoffset: Starting index offset within sendbuf.
