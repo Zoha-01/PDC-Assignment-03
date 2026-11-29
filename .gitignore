@@ -1,0 +1,4 @@
+﻿*.class
+.metadata/
+*.tmp
+.DS_Store
