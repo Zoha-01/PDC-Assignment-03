@@ -8,3 +8,4 @@
 - MPI_COMM_SIZE (MPI.COMM_WORLD.Size): Returns total number of processes in communicator.
 - MPI_COMM_RANK (MPI.COMM_WORLD.Rank): Returns unique zero-based rank ID of caller.
 - MPI_SEND (MPI.COMM_WORLD.Send): Blocking point-to-point send to destination rank.
+- MPI_RECV (MPI.COMM_WORLD.Recv): Blocking point-to-point receive from source rank.
