@@ -18,3 +18,4 @@
 - Verified mpjdaemon.bat -boot starts background MPJDaemon service on localhost.
 - Verified mpjdaemon.bat -status reports active daemon process ID.
 - Documented mpjclean behavior for terminating hung user processes on Linux clusters.
+- Verified mpjdaemon.bat -halt gracefully shuts down active daemon instances.
