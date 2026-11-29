@@ -20,3 +20,4 @@
 - Documented mpjclean behavior for terminating hung user processes on Linux clusters.
 - Verified mpjdaemon.bat -halt gracefully shuts down active daemon instances.
 ## 2.4 JVM Memory, CLI Arguments & Logging Configuration
+- Documented passing JVM heap flags (-Xms and -Xmx) via mpjrun execution script.
