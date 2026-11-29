@@ -14,3 +14,4 @@
 - Imported C source files and JNI headers from src/mpjdev/natmpjdev/lib/.
 - Built nativempjdev.dll and deployed binary into MPJ Express lib/ folder.
 ## 2.3 Cluster Machines File & Daemon Administration
+- Created plain-text machines configuration file listing target compute node hosts.
