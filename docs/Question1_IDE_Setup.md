@@ -5,3 +5,4 @@
 - Added %JAVA_HOME%\bin and %MPJ_HOME%\bin to the Windows system PATH.
 - Downloaded Eclipse IDE for Java Developers (x86_64) and extracted to local drive.
 ## 1.2 Debugger Plugin Installation
+- Unpacked MPJ_Express_Debugger_1.0.0 archive to locate the Eclipse plugin JAR.
