@@ -16,3 +16,4 @@
 - Parameter 9 root: Rank identifier of the coordinator process (Rank 0).
 ## 4.3 Parallel Array Doubling Workflow
 - Validated execution across exactly 4 processes with unit chunk size of 4.
+- Populated 16-element integer array [1..16] in root sendBuffer on Process 0.
