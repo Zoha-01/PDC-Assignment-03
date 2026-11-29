@@ -25,3 +25,4 @@
 - Verified Step Into (F5), Step Over (F6), and Step Return (F7) thread controls.
 ## 1.5 Remote Debugging & Working Directory State Partitioning
 - Contrasted localhost port-based multicore debugging with host-based cluster debugging.
+- Explained working directory state partition errors caused by unshared node paths.
