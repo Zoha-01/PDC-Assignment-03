@@ -12,3 +12,4 @@
 ## 1.3 Java Project & Multicore Configuration
 - Created a new Java Project named PDC_Assignment_03 in Eclipse workspace.
 - Disabled module-info.java creation to maintain classpath compatibility with MPJ.
+- Opened Build Path > Configure Build Path > Libraries > Add External JARs.
