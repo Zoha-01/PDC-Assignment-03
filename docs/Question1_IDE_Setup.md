@@ -9,3 +9,4 @@
 - Copied MPJ_Express_Debugger_1.0.0.jar into the Eclipse plugins/ directory.
 - Launched eclipse.exe with Administrator privileges to register new OSGi bundles.
 - Opened Run > Run Configurations and verified MPJ Express Application entry.
+## 1.3 Java Project & Multicore Configuration
