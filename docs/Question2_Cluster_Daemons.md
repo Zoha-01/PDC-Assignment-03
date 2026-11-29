@@ -16,3 +16,4 @@
 ## 2.3 Cluster Machines File & Daemon Administration
 - Created plain-text machines configuration file listing target compute node hosts.
 - Verified mpjdaemon.bat -boot starts background MPJDaemon service on localhost.
+- Verified mpjdaemon.bat -status reports active daemon process ID.
