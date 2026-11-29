@@ -26,3 +26,4 @@
 ## 1.5 Remote Debugging & Working Directory State Partitioning
 - Contrasted localhost port-based multicore debugging with host-based cluster debugging.
 - Explained working directory state partition errors caused by unshared node paths.
+- Documented resolution using shared network storage (NFS/SMB) and -wdir parameter.
