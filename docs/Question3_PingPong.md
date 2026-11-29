@@ -1,3 +1,4 @@
 ﻿# Question 3: MPI Lifecycle, Communicators, and Point-to-Point Ping-Pong
 ## 3.1 Three-Stage MPI Application Lifecycle
 - Stage 1 Initialization: Setting up runtime environment and querying process topology.
+- Stage 2 Communication: Exchanging typed buffers between processes via message passing.
