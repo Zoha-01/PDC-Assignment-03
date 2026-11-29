@@ -11,3 +11,4 @@
 - Added %JAVA_HOME%\include and %JAVA_HOME%\include\win32 to include directories.
 - Added native MPI SDK Include path to C/C++ Additional Include Directories.
 - Linked native MPI library directory and added msmpi.lib to Linker dependencies.
+- Imported C source files and JNI headers from src/mpjdev/natmpjdev/lib/.
