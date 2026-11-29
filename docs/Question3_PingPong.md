@@ -3,3 +3,4 @@
 - Stage 1 Initialization: Setting up runtime environment and querying process topology.
 - Stage 2 Communication: Exchanging typed buffers between processes via message passing.
 - Stage 3 Termination: Releasing communication resources cleanly before exit.
+## 3.2 Six Core MPI Routines
