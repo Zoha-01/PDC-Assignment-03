@@ -22,3 +22,4 @@
 ## 2.4 JVM Memory, CLI Arguments & Logging Configuration
 - Documented passing JVM heap flags (-Xms and -Xmx) via mpjrun execution script.
 - Explained how MPI.Init(args) strips MPJ flags and returns clean user arguments.
+- Documented enabling DEBUG and INFO log levels in conf/log4j.properties.
