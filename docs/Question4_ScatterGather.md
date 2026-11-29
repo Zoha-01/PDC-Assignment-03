@@ -2,3 +2,4 @@
 ## 4.1 Theoretical Mechanics of Scatter and Gather
 - Explained collective communication where all communicator ranks participate together.
 - Contrasted one-to-all Scatter partitioning with all-to-one Gather aggregation.
+- Analyzed how Scatter slices root buffer into equal contiguous chunks by rank.
